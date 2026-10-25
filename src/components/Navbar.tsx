@@ -3,7 +3,7 @@
 export default function Navbar() {
 return ( 
 
-    <nav className="sticky top-0 z-50 backdrop-blur-xl border-b border-white/10 bg-black/40"> 
+    <nav className="fixed w-full top-0 z-50 backdrop-blur-xl border-b border-white/10 bg-black/40"> 
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between"> 
         <h1 className="text-2xl font-black tracking-wider">
           ANIETIE
