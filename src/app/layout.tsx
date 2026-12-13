@@ -1,3 +1,4 @@
+
 import "./globals.css";
 import { Geist } from "next/font/google";
 import SmoothScroll from "../components/SmoothScroll";
@@ -73,6 +74,9 @@ export default function RootLayout({
       "https://x.com/Anietiente2011",
       "https://instagram.com/anietieetim2011",
       "https://github.com/anietie2011",
+      "https://www.linkedin.com/in/anietienteabasi-etim-b2526a37b/",
+      "https://www.youtube.com/@AnietienteabasiEtim",
+      // Add your actual Facebook profile URL here
     ],
     address: {
       "@type": "PostalAddress",
